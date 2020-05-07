@@ -1,10 +1,11 @@
 # This document is currently a draft!
 
-* Clone the repo
-* Install dependencies
-* Build the extension
-* Install it in Chrome
-* Add a new dice to the list
-* Modify the dice with either blender or Photoshop/Photopea
-* Rebuild the extension and refresh Chrome
-* Submit a PR
+## 1. Clone the repository
+## 2. Install the dependencies
+## 3. Build the extension
+## 4. Install the extension in Chrome
+## 4. Add a new dice from a template
+## 5.a Modify the dice with Blender
+## 5.b Modify the dice with Photoshop
+## 6. Update the extension
+## 7. Submit a Pull Request
