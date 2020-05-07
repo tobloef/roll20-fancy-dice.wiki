@@ -32,5 +32,5 @@ Go to the url `chrome://extensions/` and enable Developer mode in the top right 
 ## 4. Add a new dice from a template
 ## 5.a Modify the dice with Blender
 ## 5.b Modify the dice with Photoshop
-## 6. Update the extension
+## 6. Test the extension
 ## 7. Submit a Pull Request
