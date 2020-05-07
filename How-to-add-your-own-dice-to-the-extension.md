@@ -25,7 +25,7 @@ You can now try to build the Chrome extension to make sure everything works. Use
 
 ## 4. Install the extension in Chrome
 
-Visit [chrome://extensions/](chrome://extensions/) and enable Developer mode in the top right corner. Then click the "Load Unpacked" button in the top left corner and select the `build` folder inside `roll20-fancy-dice`. You now have the development version of the extension installed and create a new build of the extension you can click the "Reload extension" button and then refresh Roll20 to use your new version.
+Go to the url `[chrome://extensions/](chrome://extensions/)` and enable Developer mode in the top right corner. Then click the "Load Unpacked" button in the top left corner and select the `build` folder inside `roll20-fancy-dice`. You now have the development version of the extension installed and create a new build of the extension you can click the "Reload extension" button and then refresh Roll20 to use your new version.
 
 ![](https://i.imgur.com/mZM9DTh.png)
 
