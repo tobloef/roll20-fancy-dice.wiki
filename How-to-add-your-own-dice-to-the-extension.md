@@ -1,6 +1,6 @@
 # This document is currently a draft!
 
-You can skip most of there steps if you're already familiar with GitHub. I encourage you to set everything up yourself, but if you end up creating some cool dice, but can't figure out how to do the stuff with the code, let me know and we will figure something out.
+You can skip some of these steps if you're already familiar with GitHub and Chrome extension development. I encourage you to set everything up yourself, but if you end up creating some cool dice and can't figure out how to do the stuff with the code, let me know and we will figure something out.
 
 ## 1. Clone the repository
 Download the code as a [.zip file](https://github.com/tobloef/roll20-fancy-dice/archive/master.zip) or clone it with git. I recommend the [GitHub Desktop](https://desktop.github.com/) client.
