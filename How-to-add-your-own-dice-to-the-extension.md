@@ -1,6 +1,4 @@
-# This document is currently a draft!
-
-This guide is written with non-programmers in mind. You can skip some of these steps if you're already familiar with GitHub and Chrome extension development. I encourage you to set everything up yourself, but if you end up creating some cool dice and can't figure out how to do the stuff with the code, let me know and we will figure something out.
+This guide is written with non-programmers in mind. You can skip some of these steps if you're already familiar with GitHub and Chrome extension development. I encourage you to set everything up yourself, but if you end up creating some cool dice and can't figure out how to do the stuff with the code, let me know and we will figure something out. Please do try to figure it out by yourself first though, I believe in you 💪
 
 ## 1. Clone the repository
 Download the code as a [.zip file](https://github.com/tobloef/roll20-fancy-dice/archive/master.zip) or clone it with git. I recommend the [GitHub Desktop](https://desktop.github.com/) client.
@@ -37,7 +35,7 @@ Dice are defined in the `roll20-fancy-dice/src/shared/custom-dice-types.js` file
  * `useColor`, which decides whether the user's Roll20 color will be applied to the dice. For most dice, this will probably be `false`. A user's Roll20 dice color tints the texture of a dice based on how light the underlying color is. So white will be the exact user-selected color, while black will just be black. Anything in between will be a darker version of the user's color. So the only time it makes sense setting `useColor` to `true`, is with greyscale textures with this in mind.
  * You should also set the key of the new dice configuration you just made. This should just be the same as the `key` field but in uppercase.
 
-That's all the code you will need to write and you're now ready to create the textures for the dice. In the `roll20-fancy-dice/assets/custom-dice` folder you will find a bunch of folders containing the textures for the various dice. Each custom skin for the dice has a number of sub-folders with the textures for each side of each size of dice. To create a new custom dice skin you will need to create or modify these texture files. I have personally used two different methods for different dice, either with the free 3D software Blender or with a Photoshop compatible program such as PhotoShop or the free online tool Photopea. Below you will find a quick guide for both of these processes. I have also experimented with other methods such as taking photos of dice or scanning them, but I have so far been unsuccessful with these.
+That's all the code you will need to write and you're now ready to create the textures for the dice. In the `roll20-fancy-dice/assets/custom-dice` folder you will find a bunch of folders containing the textures for the various dice. Each custom skin for the dice has a number of sub-folders with the textures for each side of each size of dice. To create a new custom dice skin you will need to create or modify these texture files. I have personally used two different methods for different dice, either with the free 3D software Blender or with a Photoshop-compatible program such as PhotoShop or the free online tool Photopea. Below you will find a quick guide for both of these processes. I have also experimented with other methods such as taking photos of dice or scanning them, but I have so far been unsuccessful with these.
 
 ## 5.a Modify the dice with Blender
 
@@ -61,13 +59,17 @@ To create your own texture, I recommend just copy-pasting one of the groups that
 
 If you like me don't know a lot about shaders then this part will likely be trial and error, but I encourage you to just fiddle around with the sliders and add some new nodes to create interesting combinations.
 
-Once you have a result that you like you need to bake the shader to the texture. This will overwrite the images in the `textures` folders, which is why you created a backup earlier. The steps to do this are outlined in the list below as well as in the screenshots under that.
+Once you have a result that you like, you need to bake the shader to the texture. This will overwrite the images in the `textures` folders, which is why you created a backup earlier. The steps to do this are outlined in the list below as well as in the screenshots under that.
 
  1. Select all 8 dice models.
  2. Open `Render Properties` and click `Bake`. Wait for a moment while the images bake. The dice will all turn black or something similar, that's because of the blending. Don't worry about it.
  3. In the image viewer, click on `Image >  Save all images`.
 
+![Select the models](https://i.imgur.com/fCICj8W.png)
 
+![Bake the textures](https://i.imgur.com/r8uQyUQ.png)
+
+![Save the images](https://i.imgur.com/IcwGCz4.png)
 
 If everything went well, you should be able to view your textures in the various `textures` folders inside `/roll20-fancy-dice/assets/custom-dice/blender`.
 
@@ -86,4 +88,18 @@ Create a new build of the extension, as described in an earlier section. Make su
 Create an appropriate thumbnail for the dice skin and place it inside the folder for the custom dice you created earlier, with the name `thumbnail.png`. I usually take a screenshot on a grey background (#eeeeee to match the extension background) and move the dice to an aesthetically pleasing locating in an image editing tool. You could maybe also create some kind of icon or something if that makes more sense, but I think it that it's nice if the thumbnails follow the same conventions.
 
 ## 8. Submit a Pull Request
+
+Before you submit your changes, I would just like to take this opportunity to congratulate you on making it this far. I hope you had fun or at least learned something new. When you create the Pull Request, the changes you've made to the project will be proposed and the maintainer of the project will be able to approve or reject the request. I would like for the dice in the extension to maintain a certain standard of quality, so there may be situations where the proposed new dice doesn't quite make the cut. But that's alright, as you can now show your friends how to install your version of the extension. The server will still store your use of these new unofficial dice, so people with your version will be able to see them. People with the main version will just see the normal Roll20 dice. That being said, please *do* submit your dice, I would really love to see them and possibly get them into the main version. 
+
+You will need to create a fork, then commit and push your changes before you can create a Pull Request. You can do this in GitHub desktop like so:
+
+![Fork, commit and push](https://i.imgur.com/TBsZXv8.gif)
+
+After this, you can click `Branch > Create pull request`.
+
+![Create Pull Request](https://i.imgur.com/rLTCAIv.png)
+
+This will open up GitHub in your browser where you can then finalize the Pull Request. Once you've created the Pull Request, I'll try to get to it as soon as I have time.
+
+And that's it. Thanks for reading and good luck!
 
